@@ -9,6 +9,8 @@ Card images for an unofficial, fan-made English Tabletop Simulator mod of **Last
 | Path | What it is |
 |---|---|
 | `setN/{id}.jpg` | One image per card, e.g. `set1/1-001.jpg`, `set4/4-A001.jpg`, `set5/5-T033.jpg`. 1146×1600; the landscape Structures are 1146×820. |
+| `cards.json` | What the mod reads: every card's English name, hover description, landscape flag, image revision and the Chrono Rares/tokens that go outside the game with it. |
+| `back.jpg` | The official card back (from the official online draft tool), scaled to card size. |
 | `manifest.json` | Every card: `file`, English `name`, `set`, `landscape`, `width`, `height`, a content `hash` and a revision number `rev`. |
 
 Image URL pattern for the mod:
